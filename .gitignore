@@ -1,0 +1,8 @@
+build/
+sdkconfig
+sdkconfig.old
+.vscode/
+catatan/
+main/drivers/led/
+main/interfaces/led/
+main/systems/led/
